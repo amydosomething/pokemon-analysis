@@ -1,6 +1,4 @@
 # Pokemon Dataset Analysis with Seaborn and Matplotlib
-# Author: Your Name
-# Date: September 15, 2025
 
 import pandas as pd
 import numpy as np
