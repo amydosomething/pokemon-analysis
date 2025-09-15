@@ -209,7 +209,7 @@ pip install pandas numpy matplotlib seaborn
 
 3. Run the analysis:
 ```bash
-python pokemon_analysis.py
+python pokemon.py
 ```
 
 4. The script will generate all 13 visualizations and save them as PNG files
@@ -229,26 +229,5 @@ python pokemon_analysis.py
 - **Most Balanced Type**: Water (consistent performance across all stats)
 - **Most Specialized Types**: Fighting (Attack focus), Steel (Defense focus)
 
-## Future Analysis Ideas
-
-- **Evolution chain analysis** - How stats change through evolution
-- **Regional variant comparisons** - Alolan vs original forms
-- **Competitive tier analysis** - Meta relevance based on stats
-- **Type effectiveness correlation** - How stats relate to type matchups
-- **Machine learning classification** - Predict legendary status from stats
-- **Move pool analysis** - Correlation between stats and available moves
-- **Generational power creep** - Statistical inflation over time
-
-## Academic Value
-
-This analysis demonstrates proficiency in:
-- **Statistical Data Analysis** using Python
-- **Advanced Data Visualization** techniques
-- **Multi-dimensional Data Interpretation**
-- **Pattern Recognition** in large datasets
-- **Professional Documentation** and presentation
-- **Hypothesis Testing** through visual analysis
-
----
 
 *This comprehensive analysis showcases the power of modern data visualization tools in uncovering complex patterns and relationships within gaming datasets, providing both analytical depth and visual appeal suitable for academic presentation.*
